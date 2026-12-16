@@ -1,31 +1,32 @@
-## Hi there, I'm Sandra Viana! 👋
+# Sandra Viana de Jesus
 
-**AI Quality & Multimodal Evaluation Specialist | RLHF | Prompt Design | Audio, Voice & Video QA**
+**AI Training & Data Quality Specialist · Brazilian Portuguese**
 
-I am an independent AI Data & Linguistic Specialist based in São Paulo, Brazil, with a background in Accounting and over 10 years of analytical, financial review, and text-quality experience. I specialize in training, evaluating, and refining Large Language Models (LLMs) and multimodal AI systems—ranking responses against complex rubrics, designing multi-constraint prompts, and evaluating speech, images, and video against source material.
+[Portfolio](https://sandraviannaj151-cyber.github.io/portfolio/) · [Résumé (PDF)](https://sandraviannaj151-cyber.github.io/portfolio/Sandra_Viana_de_Jesus_Resume.pdf) · [Training & qualifications (PDF)](https://sandraviannaj151-cyber.github.io/portfolio/Sandra_Viana_Qualifications.pdf) · [LinkedIn](https://www.linkedin.com/in/sandra-viana-ai-specialist)
 
----
+I evaluate AI responses, edit transcripts and review dubbed audio in Brazilian Portuguese. I work remotely from São Paulo, Brazil. Portuguese is my native language, and I speak English and Spanish fluently.
 
-### 🎯 Core Expertise in AI Training & QA
-* **LLM Evaluation & Prompt Design:** RLHF pairwise ranking, instruction-following testing, multi-constraint prompt engineering, hallucination detection, fact-checking, and Brazilian/European Portuguese grammar & style editing.
-* **Audio, Voice Acting & TTS:** Verbatim audio transcription, voice sample recording, script dubbing, reference voice interpretation (adapting tone, timing, and delivery), Speech-to-Text (STT) verification, and Text-to-Speech (TTS) naturalness rating.
-* **Multimodal, Video & Search QA:** Image and video content verification against model descriptions, live webpage evaluation, UI/UX rubric scoring, map & local search evaluation, and business/financial logic reasoning.
+## What I review
 
----
+- **Language models and RLHF** — I compare answers against a rubric, check facts and instructions, and explain which details support my ranking.
+- **Speech and dubbing** — I listen for missing words, speaker changes and timing errors. I also check automated transcripts (ASR) and review pronunciation and rhythm in synthetic speech (TTS).
+- **Localization and visual content** — I adapt language for Brazilian readers and check captions, images, video and search results against the source.
 
-### 🌐 Languages
-* 🇧🇷 **Portuguese (Brazil):** Native
-* 🇺🇸 **English:** Fluent (Professional working proficiency)
-* 🇪🇸 **Spanish:** Fluent
+## Selected experience
 
----
+| Platform | Work or qualification |
+| --- | --- |
+| Outlier | LLM evaluation, prompt design, rubric writing and multimodal review |
+| Centific / OneForma | Completed 40 of 40 assigned audio evaluation tasks in Brazilian Portuguese |
+| FutureBeeAI / Yugo | Brazilian Portuguese transcription · 29/29 on the qualification test |
+| Alignerr | Qualified in audio transcription, transcript editing and Portuguese search quality evaluation |
+| CNTXT AI | Recorded Brazilian Portuguese speech for voice datasets |
+| Appen | Qualified for image captioning, metadata tagging and visual evaluation |
 
-### 🛠️ Tools & Digital Creation
-* **Audio, Data & Productivity:** Audacity, Windows Voice Recorder, Notion, Google Workspace, Microsoft Excel, Salesforce, and Pipedrive.
-* **Web & Content Projects:** AI portfolio websites, browser-based interactive games, educational e-books, and remote AI training mentorship.
+I completed [AI Training and Evaluation: The Basics](https://sandraviannaj151-cyber.github.io/portfolio/Sandra_Viana_Sovrano_AI.webp) with Sovrano AI. My [portfolio](https://sandraviannaj151-cyber.github.io/portfolio/#samples) shows how I approach individual review decisions.
 
----
+## Other projects
 
-### 📫 Connect with Me
-* **Portfolio:** [Sandra Viana — AI Portfolio](https://sandra-viana-portfolio-ia.sandraviannaj151.chatgpt.site/)
-* **LinkedIn:** [Sandra Viana](www.linkedin.com/in/sandra-viana-ai-specialist)
+I built a [quoting app for a catering business](https://arnaldo-bbq-orcamentos.sandraviannaj151.chatgpt.site/), created the browser game [GT Adventure](https://gt-adventure-guga-island.berrypark258.chatgpt.site/) and wrote and narrated [children’s stories](https://go.hotmart.com/M108607423H).
+
+**Contact** · [Email](mailto:sandraviannaj151@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sandra-viana-ai-specialist) · [Extended portfolio](https://sandra-viana-ai-evaluation-portfolio.sandraviannaj151.chatgpt.site/)
