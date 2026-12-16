@@ -28,4 +28,4 @@ I am an independent AI Data & Linguistic Specialist based in São Paulo, Brazil,
 
 ### 📫 Connect with Me
 * **Portfolio:** [Sandra Viana — AI Portfolio](https://sandra-viana-portfolio-ia.sandraviannaj151.chatgpt.site/)
-* **LinkedIn:** [Sandra Viana](https://www.linkedin.com/in/sandra-vianna-3779072a8)
+* **LinkedIn:** [Sandra Viana](www.linkedin.com/in/sandra-viana-ai-specialist)
