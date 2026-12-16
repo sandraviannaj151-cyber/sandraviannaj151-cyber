@@ -15,9 +15,8 @@ I am an independent AI Data & Linguistic Specialist based in São Paulo, Brazil,
 
 ### 🌐 Languages
 * 🇧🇷 **Portuguese (Brazil):** Native
-* 🇵🇹 **Portuguese (Portugal):** Fluent
 * 🇺🇸 **English:** Fluent (Professional working proficiency)
-* 🇪🇸 **Spanish:** Basic
+* 🇪🇸 **Spanish:** Fluent
 
 ---
 
